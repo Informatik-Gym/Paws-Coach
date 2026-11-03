@@ -1,14 +1,14 @@
 body {
-    background-color: #F9F7F0
+    background-color: #F9F7F0;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
-.bild {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-
-}
 
 .breitbild {
     width: 100vw;
     height: auto
+}
+
+p {
+    text-align: center;
 }
