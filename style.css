@@ -1,16 +1,20 @@
 body {
     background-color: #F9F7F0;
-    font-family: Playfair Display, sans-serif;
+    font-family: Georgia, 'Times New Roman', Times, serif;
 
 }
 
 
 .breitbild {
     width: 100vw;
-    height: auto
+    height: auto display: block;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 p {
     text-align: center;
     font-size: 60px;
+    color: #55654B;
+    font-weight: 800;
 }
