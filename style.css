@@ -1,6 +1,16 @@
 body {
     background-color: #F9F7F0;
     font-family: Georgia, 'Times New Roman', Times, serif;
+    overflow-x: hidden;
+}
+
+
+.angebote-link {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    color: #55654B;
+    font-size: 20px;
 
 }
 
@@ -14,8 +24,10 @@ p {
     text-align: center;
     font-size: 60px;
     color: #55654B;
-    font-weight: 800;
-    margin-top: 30px;
+    font-weight: 1000;
+    margin-top: 100px;
+    transform: translateX(-20px);
+
 }
 
 .logo {
@@ -24,4 +36,14 @@ p {
     max-width: 300px;
     height: auto;
     margin: 0;
+
+}
+
+.p1 {
+    text-align: center;
+    font-size: 45px;
+    color: #D6C3A5;
+    font-weight: 2000;
+    margin-top: 100px;
+    transform: translateX(-20px);
 }
