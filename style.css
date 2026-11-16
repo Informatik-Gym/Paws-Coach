@@ -8,7 +8,7 @@ body {
 .angebote-link {
     position: absolute;
     top: 30px;
-    right: 150px;
+    right: 223px;
     color: #55654B;
     font-size: 20px;
 
@@ -32,7 +32,7 @@ p {
 .logo {
     display: block;
     width: 100%;
-    max-width: 300px;
+    max-width: 230px;
     height: auto;
     margin: 0;
 
@@ -237,7 +237,7 @@ p {
 
     position: absolute;
     top: 30px;
-    right: 323px;
+    right: 390px;
     color: #55654B;
     font-size: 20px;
 
@@ -260,7 +260,7 @@ p {
 
 .adresse {
     position: absolute;
-    top: 220px;
+    top: 180px;
     left: 10px;
     display: flex;
     align-items: center;
@@ -313,4 +313,12 @@ p {
     right: 30px;
     color: #55654B;
     font-size: 20px;
+}
+
+.mich {
+    text-align: center;
+    color: #55654B;
+    font-size: 20px;
+
+
 }
