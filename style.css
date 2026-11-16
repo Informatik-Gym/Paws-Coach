@@ -8,7 +8,7 @@ body {
 .angebote-link {
     position: absolute;
     top: 30px;
-    right: 40px;
+    right: 150px;
     color: #55654B;
     font-size: 20px;
 
@@ -94,7 +94,7 @@ p {
     font-size: 60px;
     color: #55654B;
     font-weight: 700;
-    margin-top: 30px;
+    margin-top: 100px;
 
 }
 
@@ -117,22 +117,6 @@ p {
 }
 
 
-
-
-.bild1 {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-}
-
-.bild1 img {
-    width: 500px;
-    height: 500px;
-    object-fit: contain;
-
-}
-
 .text {
     text-align: center;
     font-size: 20px;
@@ -141,4 +125,192 @@ p {
     margin-top: 10px;
     font-family: Arial, Helvetica, sans-serif;
 
+}
+
+.bild1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 5px;
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.bild1 img {
+    width: 100%;
+    max-width: 400px;
+    height: 400px;
+    object-fit: contain;
+}
+
+.dog {
+
+    font-size: 60px;
+    color: #55654B;
+    text-align: center;
+    margin-top: 100px;
+    font-weight: 700;
+    margin-bottom: 3%;
+
+
+}
+
+.bild2 {
+
+    display: block;
+    margin: 0 auto;
+}
+
+.text5 {
+
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 20px;
+    color: #55654B;
+    font-weight: 450;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    line-height: 2;
+
+}
+
+
+.grossertitel {
+
+    font-size: 25px;
+    color: #D6C3A5;
+    text-align: center;
+    margin-top: 40px;
+    font-weight: 700;
+    margin-bottom: 0%;
+
+}
+
+.video1 {
+
+    font-size: 33px;
+    color: #D6C3A5;
+    text-align: center;
+    margin-top: 100px;
+    font-weight: 700;
+    margin-bottom: 0%;
+
+}
+
+.email {
+
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 30px;
+    color: #899B9A;
+    font-weight: 700;
+    margin-top: 55px;
+}
+
+
+
+.mein-video {
+    width: 1000px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+}
+
+.weiter {
+
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 20px;
+    color: #D6C3A5;
+    font-weight: 700;
+    margin-top: 10px;
+
+
+}
+
+
+.index {
+
+    position: absolute;
+    top: 30px;
+    right: 323px;
+    color: #55654B;
+    font-size: 20px;
+
+
+}
+
+
+.emailadresse {
+
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-size: 25px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #55654B;
+
+}
+
+.adresse {
+    position: absolute;
+    top: 220px;
+    left: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #8b6f47;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.brief {
+    font-size: 20px;
+}
+
+.video5 {
+
+    font-size: 25px;
+    color: #D6C3A5;
+    text-align: center;
+    margin-top: 100px;
+    font-weight: 700;
+    margin-bottom: 0%;
+
+
+}
+
+.bild0 {
+
+    display: block;
+    width: 1000px;
+    height: auto;
+    margin: 0 auto;
+
+
+}
+
+.meistern {
+
+    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+
+}
+
+
+.ich {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    color: #55654B;
+    font-size: 20px;
 }
