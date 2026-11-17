@@ -11,7 +11,7 @@ Wenn es sich um Tiere und Lebewesen handelt, ist die passende Farbe einfach grü
 
 # Zeitplanung 
 
-Woche 1: Installation gemacht, bisschen Palnung angefangen
+Woche 1: Installation gemacht, bisschen Planung angefangen
 
 Woche 2: Installation beendet und Ideensammlungen angefangen und bisschen mitdem HTML ausseinandergesetzt, mit der Palnung angefangen
 
@@ -24,4 +24,6 @@ Woche 5: Vielleicht KI benutzen(eigentlich hoffentlich nicht) und sonst weiter p
 Woche 6: Langsam zu ende kommen: Alle Dokumentationen beenden und alles fertigstellen und am 18.11.2026 seriös abgeben.
 
 
+# Quellen
 
+[KI: Cooler Grün-Beige Effekt im Kästchen in preise.html & übermich.html](https://chatgpt.com/share/6afc42b9-572c-83ed-9f8e-172e9f270e29)
