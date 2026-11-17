@@ -318,7 +318,138 @@ p {
 .mich {
     text-align: center;
     color: #55654B;
-    font-size: 20px;
+    font-size: 60px;
+    margin-top: 100px;
+}
 
+
+
+.kaestchen {
+    background-color: #fffdf9;
+    border: 2px solid #b69a7b;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 20px;
+    margin-top: 100px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+    background:
+        radial-gradient(at 15% 20%, #e0f5e9 0%, transparent 30%),
+        radial-gradient(at 85% 75%, #e0f5e9 0%, transparent 25%),
+        radial-gradient(at 75% 15%, #eaf8ef 0%, transparent 20%),
+        radial-gradient(at 25% 85%, #eaf8ef 0%, transparent 25%),
+        #fffdf9;
+}
+
+
+
+
+.hund {
+    text-align: center;
+    color: #55654B;
+    font-size: 20px;
+    margin-top: 3px;
+
+}
+
+.img {
+
+    display: block;
+    width: 600px;
+    height: auto;
+    margin: 0 auto;
+
+
+}
+
+.text6 {
+
+    text-align: center;
+    color: #55654B;
+    font-size: 25px;
+    margin-top: 80px;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+.Fragen {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 15px;
+    color: #899B9A;
+    font-weight: 700;
+    margin-top: 100px;
+
+
+}
+
+.senden {
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-size: 17px;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #55654B;
+
+}
+
+.preis {
+
+
+    position: absolute;
+    top: 30px;
+    right: 147px;
+    color: #55654B;
+    font-size: 20px;
+}
+
+
+.lösungen {
+
+
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 20px;
+    color: #55654B;
+    font-weight: 450;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    line-height: 2;
+}
+
+.kontaktieren {
+
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+    margin-top: 80px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #899B9A;
+}
+
+.info {
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #55654B;
+
+
+}
+
+
+.picture {
+
+    display: block;
+    width: 700px;
+    height: auto;
+    margin: 0 auto;
+    margin-bottom: 30px;
 
 }
