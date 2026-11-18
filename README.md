@@ -28,11 +28,11 @@ Woche 6: Langsam zu ende kommen: Alle Dokumentationen beenden und alles fertigst
 
 [KI: Cooler Grün-Beige Effekt im Kästchen in preise.html & übermich.html](https://chatgpt.com/share/6afc42b9-572c-83ed-9f8e-172e9f270e29)
 
-[Recherche nach Javascript füt Sprachwechsel:](https://stackoverflow.com/questions/157260/whats-the-best-way-to-loop-through-a-set-of-elements-in-javascript)
+[Recherche nach Javascript für Sprachwechsel:](https://stackoverflow.com/questions/157260/whats-the-best-way-to-loop-through-a-set-of-elements-in-javascript)
 
-[Recherche nach Javascript füt Sprachwechsel:](https://www.w3schools.com/jsref/met_document_queryselectorall.asp)
+[Recherche nach Javascript für Sprachwechsel:](https://www.w3schools.com/jsref/met_document_queryselectorall.asp)
 
-[Recherche nach Javascript füt Sprachwechsel:](https://www.w3schools.com/jsref/event_onclick.asp)
+[Recherche nach Javascript für Sprachwechsel:](https://www.w3schools.com/jsref/event_onclick.asp)
 
 [KI: schönen Button machen für Sprachwechsel:](https://chatgpt.com/share/6afccf57-abac-83eb-9084-d3fc436189aa)
 
