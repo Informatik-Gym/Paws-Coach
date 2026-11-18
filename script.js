@@ -1,4 +1,6 @@
-var language = "de";
+
+var language = localStorage.getItem("language") || "de";
+
 function changeLanguage() {
     if (language == "de") {
         english = document.querySelectorAll(".en");
@@ -25,4 +27,19 @@ function changeLanguage() {
         }
         language = "de";
     }
+
+    localStorage.setItem("language", language);
 }
+
+document.addEventListener("DOMContentLoaded", function () {
+    if (language == "en") {
+        english = document.querySelectorAll(".en");
+        for (const element of english) {
+            element.style.display = "block";
+        }
+        deutsch = document.querySelectorAll(".de");
+        for (const element of deutsch) {
+            element.style.display = "none";
+        }
+    }
+});
