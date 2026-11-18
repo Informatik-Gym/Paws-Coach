@@ -36,6 +36,8 @@ Woche 6: Langsam zu ende kommen: Alle Dokumentationen beenden und alles fertigst
 
 [KI: schönen Button machen für Sprachwechsel:](https://chatgpt.com/share/6afccf57-abac-83eb-9084-d3fc436189aa)
 
+[KI: Auf Javascript umstellen, dass die Sprache bestehen bleibt, die ich wähle und sich nicht änderet](https://chatgpt.com/share/6afd70ee-aee8-83eb-a271-57ff98a6b0d0)
+
 
 
 
