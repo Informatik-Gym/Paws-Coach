@@ -30,13 +30,13 @@ Woche 6: Langsam zu ende kommen: Alle Dokumentationen beenden und alles fertigst
 
 [Recherche nach Javascript für Sprachwechsel:](https://stackoverflow.com/questions/157260/whats-the-best-way-to-loop-through-a-set-of-elements-in-javascript)
 
-[Recherche nach Javascript für Sprachwechsel:](https://www.w3schools.com/jsref/met_document_queryselectorall.asp)
+[Recherche nach Javascript für Sprachwechsel](https://www.w3schools.com/jsref/met_document_queryselectorall.asp)
 
-[Recherche nach Javascript für Sprachwechsel:](https://www.w3schools.com/jsref/event_onclick.asp)
+[Recherche nach Javascript für Sprachwechsel](https://www.w3schools.com/jsref/event_onclick.asp)
 
-[KI: schönen Button machen für Sprachwechsel:](https://chatgpt.com/share/6afccf57-abac-83eb-9084-d3fc436189aa)
+[KI: schönen Button machen für Sprachwechsel](https://chatgpt.com/share/6afccf57-abac-83eb-9084-d3fc436189aa)
 
-[KI: Auf Javascript umstellen, dass die Sprache bestehen bleibt, die ich wähle und sich nicht änderet](https://chatgpt.com/share/6afd70ee-aee8-83eb-a271-57ff98a6b0d0)
+[KI: Auf Javascript umstellen, dass die Sprache bestehen bleibt, die ich wähle und sich nicht ändert](https://chatgpt.com/share/6afd70ee-aee8-83eb-a271-57ff98a6b0d0)
 
 
 
