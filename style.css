@@ -24,7 +24,7 @@ p {
     font-size: 60px;
     color: #55654B;
     font-weight: 1000;
-    margin-top: 100px;
+    margin-top: 130px;
     transform: translateX(-20px);
 
 }
@@ -144,6 +144,14 @@ p {
     max-width: 400px;
     height: 400px;
     object-fit: contain;
+}
+
+.bild1 a img {
+    transition: transform 0.3s ease;
+}
+
+.bild1 a:hover img {
+    transform: scale(1.08);
 }
 
 .dog {
@@ -268,6 +276,17 @@ p {
     color: #8b6f47;
     font-size: 15px;
     font-family: Arial, Helvetica, sans-serif;
+}
+
+.adresse {
+    display: inline-block;
+    text-decoration: none;
+    transition: transform 0.25s ease;
+    transform-origin: left center;
+}
+
+.adresse:hover {
+    transform: scale(1.1);
 }
 
 .brief {
@@ -508,4 +527,35 @@ p {
     color: #55654B;
     font-size: 20px;
 
+}
+
+.location-text {
+    position: absolute;
+    top: 20px;
+    left: 25px;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 545;
+    color: #4f391acf;
+    display: block;
+
+    margin-top: 200px;
+
+    z-index: 999;
+}
+
+
+.location-link {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.location-text {
+    transition: transform 0.25s ease;
+    transform-origin: left center;
+}
+
+.location-link:hover .location-text {
+    transform: scale(1.1);
 }
